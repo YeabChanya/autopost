@@ -1,0 +1,128 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #e5e7eb;
+  background: #0f172a;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input {
+  font: inherit;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+  padding: 18px;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #111827;
+}
+
+.form label {
+  display: grid;
+  gap: 7px;
+}
+
+.form input, .form select, .filters input, .filters select {
+  width: 100%;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  padding: 10px;
+}
+
+.form button, .actions button {
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.cards {
+  display: grid;
+  gap: 12px;
+}
+
+.cards article, .message-card {
+  display: block;
+  padding: 16px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #111827;
+  color: inherit;
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions .danger {
+  background: #991b1b;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) repeat(2, minmax(140px, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.hint {
+  color: #94a3b8;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 10px;
+  padding: 18px;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.details dd {
+  margin: 0;
+}
+
+.media-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.media-grid a {
+  color: #60a5fa;
+}
+
+@media (max-width:700px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
